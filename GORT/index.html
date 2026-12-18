@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<head>
+  <title>GORT</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header id="tabs-bar">
+    <div id="game-tabs"></div>
+  </header>
+
+  <section id="controls">
+    <button id="button-start-pause" type="button">Start</button>
+    <button id="button-stop" type="button">Stop</button>
+    <span>Match time: <strong id="match-time">00:00</strong></span>
+    <span id="status-text">IDLE</span>
+
+    <label>
+      Master volume
+      <input id="master-volume" type="range" min="0" max="1" step="0.05" />
+    </label>
+    <button id="button-master-mute" type="button">Mute All</button>
+    <button id="button-add-event" type="button">Add Event</button>
+  </section>
+
+  <main id="events-list"></main>
+
+  <footer>
+    <span id="save-status">Saved</span>
+    <button id="button-save-preset" type="button">Save</button>
+  </footer>
+
+  <template id="event-card-template">
+    <div class="event-card">
+      <div class="event-row">
+        <input type="text" class="ev-name" />
+        <strong class="ev-phase"></strong>
+        <span class="ev-next"></span>
+        <span class="ev-count"></span>
+      </div>
+      <div class="event-row">
+        <progress class="ev-progress" max="1" value="0"></progress>
+      </div>
+      <div class="event-row">
+        <label>Repeat MM:SS
+          <input type="number" class="int-min" min="0" /> :
+          <input type="number" class="int-sec" min="0" max="59" />
+        </label>
+        <select class="ev-sound"></select>
+        <button type="button" class="button-test">Test</button>
+      </div>
+      <div class="event-row">
+        <label>Volume <input type="range" class="ev-vol" min="0" max="1" step="0.05" /></label>
+        <button type="button" class="button-mute"></button>
+        <button type="button" class="button-enable"></button>
+        <button type="button" class="button-del">Delete</button>
+        <button type="button" class="button-adv">Advanced</button>
+      </div>
+      <div class="advanced-box hidden">
+        <label>Custom Start Delay MM:SS
+          <input type="number" class="del-min" min="0" /> :
+          <input type="number" class="del-sec" min="0" max="59" />
+        </label>
+        <label>
+          <input type="checkbox" class="ev-play-init" />
+          Play sound when initial delay finishes
+        </label>
+      </div>
+    </div>
+  </template>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

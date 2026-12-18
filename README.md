@@ -8,3 +8,10 @@ Just due to me having to have multiple accounts for university id like for you t
 But if possible please still make a github isssue just so i can track it
 
 
+
+Ive included a default template and a basic ding sound inside of the assets folder, it should auto detect any audio or jsons you put in those folders
+
+
+
+
+Just as a final note, im sorry to any people trying to look through the code it isnt really commented well

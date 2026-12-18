@@ -1,0 +1,17 @@
+{
+  "id": "default",
+  "name": "Default",
+  "events": [
+    {
+      "id": "event-1",
+      "name": "Test",
+      "enabled": true,
+      "muted": false,
+      "initialDelaySeconds": 0,
+      "intervalSeconds": 2,
+      "playOnInitialStart": true,
+      "sound": "ding.mp3",
+      "volume": 0.85
+    }
+  ]
+}
