@@ -1,2 +1,7 @@
-/GORT/assets/presets/
-/GORT/assets/audio/
+/GORT/assets/*
+!/GORT/assets/audio/
+/GORT/assets/audio/*
+!/GORT/assets/audio/ding.mp3
+!/GORT/assets/presets/
+/GORT/assets/presets/*
+!/GORT/assets/presets/default.json

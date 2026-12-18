@@ -10,6 +10,7 @@ But if possible please still make a github isssue just so i can track it
 
 
 Ive included a default template and a basic ding sound inside of the assets folder, it should auto detect any audio or jsons you put in those folders
+The default template and sound are tracked by Git; other files in the assets folder are ignored.
 
 
 
