@@ -12,7 +12,7 @@ But if possible please still make a github isssue just so i can track it
 Ive included a default template and a basic ding sound inside of the assets folder, it should auto detect any audio or jsons you put in those folders
 The default template and sound are tracked by Git; other files in the assets folder are ignored.
 
-
+-known error, if port 8000 is taken up/ if no console stays open when running the python file, change the port variable in run.py
 
 
 Just as a final note, im sorry to any people trying to look through the code it isnt really commented well

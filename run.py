@@ -12,6 +12,12 @@ PRESETS_DIR = Path("assets/presets")
 AUDIO_EXTS = {".mp3", ".wav", ".ogg", ".m4a"}
 
 
+
+port = 8000 # If things arent running properly change this
+
+
+
+
 class Handler(SimpleHTTPRequestHandler): #handles saving and loading
     def do_GET(self):
         path = urlparse(self.path).path
@@ -59,8 +65,8 @@ class Handler(SimpleHTTPRequestHandler): #handles saving and loading
 
 
 def main(): #starts server and auto opens web browser
-    server = ThreadingHTTPServer(("127.0.0.1", 8000), Handler)
-    webbrowser.open("http://127.0.0.1:8000")
+    server = ThreadingHTTPServer(("127.0.0.1", port), Handler)
+    webbrowser.open(f"http://127.0.0.1:{port}}")
     server.serve_forever()
 
 
