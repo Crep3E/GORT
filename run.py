@@ -66,7 +66,7 @@ class Handler(SimpleHTTPRequestHandler): #handles saving and loading
 
 def main(): #starts server and auto opens web browser
     server = ThreadingHTTPServer(("127.0.0.1", port), Handler)
-    webbrowser.open(f"http://127.0.0.1:{port}}")
+    webbrowser.open(f"http://127.0.0.1:{port}")
     server.serve_forever()
 
 
